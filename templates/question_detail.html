@@ -1,0 +1,11 @@
+<h2>{{ question.question }}</h2>
+
+<form method="post">
+  {% csrf_token %}
+  {{ form.as_p }}
+  <button type="submit">Göndər</button>
+</form>
+
+{% if selected %}
+  <p>Seçdiyin cavab: <b>{{ selected.text }}</b></p>
+{% endif %}
